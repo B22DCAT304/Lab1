@@ -1,0 +1,15 @@
+*.wav
+*.log
+*.out
+*.tmp
+*.zip
+__pycache__/
+*.pyc
+
+client/home_tar/
+client/sys_tar/
+server/home_tar/
+server/sys_tar/
+
+client/*.tar.gz
+server/*.tar.gz
